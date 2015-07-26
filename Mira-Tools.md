@@ -8,7 +8,7 @@ Some of them were taken from blender like CurveStretch(GStretch) and CurveGuide(
 MiraTools tab is located in T-Panel in Edit Mode only. As these tools are for modeling.
 
 # DrawExtrude Tool
-This tool allows a user to draw extrudes.
+This tool allows a user to draw extrudes. Inspiration of this tool was taken from Modo tools.
 
 ***
 When a user enables the tool - he will see a blue point at the center of selection. A user should drag this blue point to get more extrudes.
@@ -21,7 +21,11 @@ There are 2 main purposes for the tool:
 The most important thing in DrawExtrude is first extrude direction. If you do the first extrude in correct direction then all other extrudes will be correct too. Here is example of first extrudes:
 ![](http://i.imgur.com/4JO8sho.png)
 
-Also, the tool can make Rotation and Scale of extruded points using S, Shift+S, R, Shift+R keys when the tool is active.
+Important Shortcuts:
+* S - Scale extrude point
+* Shift+S - Scale all extrude points
+* R - Rotate extrude point
+* Shift+R - Rotate all extrude points
 
 
 # PolyLoop Tool
@@ -37,9 +41,28 @@ Important Shortcuts:
 * Ctrl+Click - ad triangle
 * C - add new triange for the last vert
 * X - delete previous vert
+* Shift+Tab - switch SurfaceSnapping Mode
 
 Some examples of usage:
 ![](http://i.imgur.com/99unjRR.png)
 ![](http://i.imgur.com/vjKXory.png)
 ![](http://i.imgur.com/mgNd29F.png)
 ![](http://i.imgur.com/JMBQDLy.png)
+
+
+# CurveSurfaces Tool
+
+CurveSurfaces is some kind of remake of Blender's BSurfaces tool. It allows a user create surfaces using curves as guides. This tool is very handy for retopology.
+
+This tool also works with existing selected loops. Just like BSurfaces tool.
+To pick a loop a user should selecta a purple point at the center of the loop when the tool is active. Then a user should use "A" key to add new curves.
+
+Here are some examples of using OnCurve Mode and Interpolation Mode:
+![](http://i.imgur.com/8MD9Fjc.png)
+![](http://i.imgur.com/ahA5NNO.png)
+
+Important Shortcuts:
+* A - add a new curve to a surface
+* Shift+A - add an entire new surface
+* Ctrl+Click - add a new point to a curve
+* Shift+Tab - switch SurfaceSnapping Mode
