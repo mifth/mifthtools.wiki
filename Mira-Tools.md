@@ -7,7 +7,7 @@ Some of them were taken from blender like CurveStretch(GStretch) and CurveGuide(
 # MiraTools Tab
 MiraTools tab is located in T-Panel in Edit Mode only. As these tools are for modeling.
 
-# Draw Extrude Tool
+# DrawExtrude Tool
 This tool allows a user to draw extrudes.
 
 ***
@@ -23,3 +23,22 @@ The most important thing in DrawExtrude is first extrude direction. If you do th
 
 Also, the tool can make Rotation and Scale of extruded points using S, Shift+S, R, Shift+R keys when the tool is active.
 
+
+# PolyLoop Tool
+
+This tool was designed to make hard surface retopology mostly. That was his primary goal. But you can use it for modeling too.
+To use it firstly a user should decide will he use either Loop-selection or without any selection. As the tool can work with a selected loop.
+
+To draw on other surface you need to switch "SurfaceSnapping" checkbox on.
+
+Important Shortcuts:
+* A - add new loop to a surface
+* Shift+A - add entire new polyloop surface
+* Ctrl+Click - ad triangle
+* C - add new triange for the last vert
+* X - delete previous vert
+
+Some examples of usage:
+![](http://i.imgur.com/99unjRR.png)
+![](http://i.imgur.com/mgNd29F.png)
+![](http://i.imgur.com/JMBQDLy.png)
