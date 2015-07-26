@@ -14,5 +14,4 @@ There are 2 main purposes:
 ![](http://i.imgur.com/yUMbVL4.png)
 
 The most important thing in DrawExtrude is first extrude direction. If you do the first extrude in correct direction then all other extrudes will be correct too. Here is example of first extrudes:
-![](http://i.imgur.com/yUMbVL4.png)
-
+![](http://i.imgur.com/4JO8sho.png)
