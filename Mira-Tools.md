@@ -40,5 +40,6 @@ Important Shortcuts:
 
 Some examples of usage:
 ![](http://i.imgur.com/99unjRR.png)
+![](http://i.imgur.com/vjKXory.png)
 ![](http://i.imgur.com/mgNd29F.png)
 ![](http://i.imgur.com/JMBQDLy.png)
