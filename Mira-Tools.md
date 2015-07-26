@@ -55,7 +55,10 @@ Some examples of usage:
 CurveSurfaces is some kind of remake of Blender's BSurfaces tool. It allows a user create surfaces using curves as guides. This tool is very handy for retopology.
 
 This tool also works with existing selected loops. Just like BSurfaces tool.
-To pick a loop a user should selecta a purple point at the center of the loop when the tool is active. Then a user should use "A" key to add new curves.
+To pick a loop a user should select a purple point at the center of the loop when the tool is active. Then a user should use "A" key to add new curves to the loops.
+Here is explanation screenshot:
+![](http://i.imgur.com/ZY69Xb5.png)
+
 
 There are 2 different modes which can help in some areas - OnCurve Mode and Interpolation Mode.
 Here are some examples of using OnCurve Mode and Interpolation Mode:
