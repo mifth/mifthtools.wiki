@@ -77,7 +77,7 @@ Important Shortcuts:
 
 # Noise Tool
 
-This tool allows a user to deform a mesh using noise. It deforms it alond point normal. Pretty handy tool when a user needs some noise.
+This tool allows a user to deform a mesh using noise. It deforms it along point normal. Pretty handy tool when a user needs some noise.
 
 Some examples:
 ![](http://i.imgur.com/MGsIg4P.png)
@@ -86,7 +86,7 @@ Some examples:
 
 # Deformer Tool
 
-This tool allows to make basic deformations like bend/twist/tape. Prtty handy for modeling.
+This tool allows to make basic deformations like bend/twist/tape. Pretty handy for modeling.
 
 Here some examples:
 ![](http://i.imgur.com/mtVgHGW.png)
