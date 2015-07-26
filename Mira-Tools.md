@@ -57,6 +57,7 @@ CurveSurfaces is some kind of remake of Blender's BSurfaces tool. It allows a us
 This tool also works with existing selected loops. Just like BSurfaces tool.
 To pick a loop a user should selecta a purple point at the center of the loop when the tool is active. Then a user should use "A" key to add new curves.
 
+There are 2 different modes which can help in some areas - OnCurve Mode and Interpolation Mode.
 Here are some examples of using OnCurve Mode and Interpolation Mode:
 ![](http://i.imgur.com/8MD9Fjc.png)
 ![](http://i.imgur.com/ahA5NNO.png)
@@ -66,3 +67,6 @@ Important Shortcuts:
 * Shift+A - add an entire new surface
 * Ctrl+Click - add a new point to a curve
 * Shift+Tab - switch SurfaceSnapping Mode
+* M - change interpolation along the curve
+* +/- - add/remove horizontal loops
+* Ctrl++/Ctrl+- - add/remove vertical loops
