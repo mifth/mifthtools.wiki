@@ -8,7 +8,9 @@ MiraTools tab is located in T-Panel in Edit Mode only. As these tools are for mo
 
 # Draw Extrude Tool
 This tool allows a user to draw extrudes.
-There are 2 main purposes:
+When a user enables the tool - he will see a blue point at the center of selection. A user should drag this blue point to get more extrudes.
+
+There are 2 main purposes for the tool:
 - Draw extruded geometry on a surface. To draw on a surface you need to enable "SurfaceSnapping" checkbox at the tools settings.
 - Draw extruded geometry on a screen.
 ![](http://i.imgur.com/yUMbVL4.png)
