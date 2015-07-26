@@ -27,7 +27,7 @@ Also, the tool can make Rotation and Scale of extruded points using S, Shift+S, 
 # PolyLoop Tool
 
 This tool was designed to make hard surface retopology mostly. That was his primary goal. But you can use it for modeling too.
-To use it firstly a user should decide will he use either Loop-selection or without any selection. As the tool can work with a selected loop.
+To use it firstly a user should decide will he use either Loop-selection or without any selection. As the tool can work with a selected loop and extend existing surface.
 
 To draw on other surface you need to switch "SurfaceSnapping" checkbox on.
 
