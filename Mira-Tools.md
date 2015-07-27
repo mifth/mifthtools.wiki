@@ -98,6 +98,18 @@ This tool is more advanced than the Deferomer Tools. It allows a user deform a m
 A user should activate the tool and draw the falloff. Then a user should apply deformations.
 Also, the LinearDeformer has history support (Ctrl+Z/Ctrl+Shift+Z) and axys constraints (X and Z keys) which make it very powerful.
 
+Important Shortcuts:
+* X/Z - axys constraints
+* Ctrl+Z/Ctrl+Shift+Z - undo/redo
+* B -  bend
+* Shift+B - Spiral
+* G - move
+* S - scale
+* Shift+S - scale forward
+* T - tape
+* Shift+T - twist
+
+
 Some examples of the tool:
 
 ![](http://i.imgur.com/SXWucbc.png?1)
