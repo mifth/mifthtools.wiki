@@ -10,14 +10,14 @@ MiraTools tab is located in T-Panel in Edit Mode only. As these tools are for mo
 # DrawExtrude Tool
 This tool allows a user to draw extrudes. Inspiration of this tool was taken from Modo tools.
 
-When a user enables the tool - he will see a blue point at the center of selection. A user should drag this blue point to get more extrudes.
+When a user enables the tool - a blue point will appear at the center of selection. A user should drag this blue point to get more extrudes.
 
 There are 2 main purposes for the tool:
 - Draw extruded geometry on a surface. To draw on a surface you need to enable "SurfaceSnapping" checkbox at the tools settings.
 - Draw extruded geometry on a screen.
 ![](http://i.imgur.com/yUMbVL4.png)
 
-The most important thing in DrawExtrude is first extrude direction. If you do the first extrude in correct direction then all other extrudes will be correct too. Here is example of first extrudes:
+The most important thing in DrawExtrude is first extrude direction. If a user does the first extrude in correct direction then all other extrudes will be correct too. Here is example of first extrudes:
 ![](http://i.imgur.com/4JO8sho.png)
 
 Important Shortcuts:
@@ -95,7 +95,7 @@ Here some examples:
 
 
 # Linear Deformer Tool
-This tool is more advanced than the Deferomer Tools. It allows a user deform a mesh in many different ways. This tool was inspired by Lightwave and Modo Falloff Tools.
+This tool is more advanced than the Deferomer Tool. It allows a user deform a mesh in many different ways. This tool was inspired by Lightwave and Modo Falloff Tools.
 
 A user should activate the tool and draw the falloff. Then a user should apply deformations.
 Also, the LinearDeformer has history support (Ctrl+Z/Ctrl+Shift+Z) and axys constraints (X and Z keys) which make it very powerful.
