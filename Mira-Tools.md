@@ -10,7 +10,6 @@ MiraTools tab is located in T-Panel in Edit Mode only. As these tools are for mo
 # DrawExtrude Tool
 This tool allows a user to draw extrudes. Inspiration of this tool was taken from Modo tools.
 
-***
 When a user enables the tool - he will see a blue point at the center of selection. A user should drag this blue point to get more extrudes.
 
 There are 2 main purposes for the tool:
