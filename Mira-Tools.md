@@ -68,12 +68,14 @@ Here are some examples of using OnCurve Mode and Interpolation Mode:
 Important Shortcuts:
 * A - add a new curve to a surface
 * Shift+A - add an entire new surface
-* Ctrl+Click - add a new point to a curve
-* Shift+Tab - switch SurfaceSnapping Mode
-* M - change interpolation along the curve
 * +/- - add/remove horizontal loops
 * Ctrl++/Ctrl+- - add/remove vertical loops
-
+* Shift+Tab - switch SurfaceSnapping Mode
+* M - change interpolation along the curve
+* Shift+Click - select additive points
+* Ctrl+Click - add a point to a curve
+* L/Shift+L - select all points of the curve.
+* Delete - delete selected points
 
 # Noise Tool
 
@@ -98,6 +100,17 @@ This tool is more advanced than the Deferomer Tools. It allows a user deform a m
 A user should activate the tool and draw the falloff. Then a user should apply deformations.
 Also, the LinearDeformer has history support (Ctrl+Z/Ctrl+Shift+Z) and axys constraints (X and Z keys) which make it very powerful.
 
+Some examples of the tool:
+
+![](http://i.imgur.com/SXWucbc.png?1)
+![](http://i.imgur.com/WZbhW4T.png?1)
+![](http://i.imgur.com/Y65FJx2.png?1)
+![](http://i.imgur.com/ZUTBkxx.png?1)
+![](http://i.imgur.com/voQ8Y63.png?1)
+![](http://i.imgur.com/DYpiPZv.png?1)
+![](http://i.imgur.com/Go2bZkg.png?1)
+![](http://i.imgur.com/Rl5MZrw.png?1)
+
 Important Shortcuts:
 * X/Z - axys constraints
 * Ctrl+Z/Ctrl+Shift+Z - undo/redo
@@ -110,18 +123,19 @@ Important Shortcuts:
 * Shift+T - twist
 
 
-Some examples of the tool:
-
-![](http://i.imgur.com/SXWucbc.png?1)
-![](http://i.imgur.com/WZbhW4T.png?1)
-![](http://i.imgur.com/Y65FJx2.png?1)
-![](http://i.imgur.com/ZUTBkxx.png?1)
-![](http://i.imgur.com/voQ8Y63.png?1)
-![](http://i.imgur.com/DYpiPZv.png?1)
-![](http://i.imgur.com/Go2bZkg.png?1)
-![](http://i.imgur.com/Rl5MZrw.png?1)
-
-
 # Curve Stretch Tool
 
+Curve Stretch Tool is a remake of Blender's GStretch tool which was included into LoopTools set. It allows to edit selected loops with curves.
+To use it a user should select some edge loops and enable the tool.
+
+Usage example:
 ![](http://i.imgur.com/K1ugZD5.png)
+
+Important Shortcuts:
+* Shift+Click - select additive points
+* Ctrl+Click - add a point to a curve
+* L/Shift+L - select all points of the curve.
+* Delete - delete selected points
+* M - change spread mode of curves
+* Shift+Tab - enable/disable surface snapping
+
