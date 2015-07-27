@@ -134,3 +134,25 @@ Important Shortcuts:
 * Delete - delete selected points
 * M - change spread mode of curves
 * Shift+Tab - enable/disable surface snapping
+
+
+# Curve Guide Tool
+
+The Curve Guide tool is a tool for deformations with the greatest help of a curve. This tool is a remake of Spline Guide tool from Lightwave which is very powerful.
+
+When the tool is enabled a user will see a line with 3 control points. A user should set the line properly to fit deformation direction. Then a user must press "Enter" key to apply direction and curve will appear.
+
+There are some deformation modes which a user can select:
+* Stretch
+* Scale
+* Shear
+* Twist
+* Deform
+
+Here is an example when a user set the line and the press "Enter" key:
+![](http://i.imgur.com/hzSuw8b.png)
+
+Deform Mode works a bit different but it allows a user to deform geometry directly in the 3d space. This mode is not perfect. It's recommended to deform low-polygonal meshes only. ut it helps in many situations during modeling.
+
+Here is a simple example of the Deform mode:
+![](http://i.imgur.com/e8FOT2H.png)
