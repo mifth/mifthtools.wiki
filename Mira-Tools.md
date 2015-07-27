@@ -149,7 +149,7 @@ There are some deformation modes which a user can select:
 * Twist
 * Deform
 
-Here is an example when a user set the line and the press "Enter" key:
+Here is an example when a user set the line and presses "Enter" key to activate the curve and the deformation:
 ![](http://i.imgur.com/hzSuw8b.png)
 
 Deform Mode works a bit different but it allows a user to deform geometry directly in the 3d space. This mode is not perfect. It's recommended to deform low-polygonal meshes only. ut it helps in many situations during modeling.
