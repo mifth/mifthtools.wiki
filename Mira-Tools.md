@@ -99,6 +99,7 @@ A user should activate the tool and draw the falloff. Then a user should apply d
 Also, the LinearDeformer has history support (Ctrl+Z/Ctrl+Shift+Z) and axys constraints (X and Z keys) which make it very powerful.
 
 Some examples of the tool:
+
 ![](http://i.imgur.com/SXWucbc.png?1) 
 ![](http://i.imgur.com/WZbhW4T.png?1) 
 ![](http://i.imgur.com/Y65FJx2.png?1)
