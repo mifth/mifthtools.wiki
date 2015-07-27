@@ -128,6 +128,8 @@ Important Shortcuts:
 Curve Stretch Tool is a remake of Blender's GStretch tool which was included into LoopTools set. It allows to edit selected loops with curves.
 To use it a user should select some edge loops and enable the tool.
 
+The tool also has SurfaceSnapping feature. A user should enable "SurfaceSnapping" checkbox.
+
 Usage example:
 ![](http://i.imgur.com/K1ugZD5.png)
 
