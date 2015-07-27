@@ -91,7 +91,7 @@ Some examples:
 This tool allows to make basic deformations like bend/twist/tape. Pretty handy for modeling.
 
 Here some examples:
-![](http://i.imgur.com/mtVgHGW.png)
+![](http://i.imgur.com/SUVBQWA.png)
 
 
 # Linear Deformer Tool
