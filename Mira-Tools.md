@@ -120,3 +120,8 @@ Some examples of the tool:
 ![](http://i.imgur.com/DYpiPZv.png?1)
 ![](http://i.imgur.com/Go2bZkg.png?1)
 ![](http://i.imgur.com/Rl5MZrw.png?1)
+
+
+# Curve Stretch Tool
+
+![](http://i.imgur.com/K1ugZD5.png)
