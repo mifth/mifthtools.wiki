@@ -152,7 +152,17 @@ There are some deformation modes which a user can select:
 Here is an example when a user set the line and presses "Enter" key to activate the curve and the deformation:
 ![](http://i.imgur.com/hzSuw8b.png)
 
-Deform Mode works a bit different but it allows a user to deform geometry directly in the 3d space. This mode is not perfect. It's recommended to deform low-polygonal meshes only. But it helps in many situations during modeling.
+Deform mode works a bit different but it allows a user to deform geometry directly in the 3d space. This mode is not perfect and Deform mode has not perfect math. It's recommended to deform only low-polygonal meshes. But it helps in many situations during modeling.
 
 Here is a simple example of the Deform mode:
 ![](http://i.imgur.com/e8FOT2H.png)
+
+Also, it's recommended to use "I" key for the Deform mode as it inverts meshes sometimes. "I" key helps to invert the mesh back.
+
+Important Shortcuts:
+* Enter - activate a curve and deformations
+* Shift+Click - select additive points
+* Ctrl+Click - add a point to a curve
+* Delete - delete selected points
+* M - change spread mode of curves
+* Shift+Tab - enable/disable surface snapping (For Deform mode only)
