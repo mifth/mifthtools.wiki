@@ -102,14 +102,8 @@ Also, the LinearDeformer has history support (Ctrl+Z/Ctrl+Shift+Z) and axys cons
 
 Some examples of the tool:
 
-![](http://i.imgur.com/SXWucbc.png?1)
-![](http://i.imgur.com/WZbhW4T.png?1)
-![](http://i.imgur.com/Y65FJx2.png?1)
-![](http://i.imgur.com/ZUTBkxx.png?1)
-![](http://i.imgur.com/voQ8Y63.png?1)
-![](http://i.imgur.com/DYpiPZv.png?1)
-![](http://i.imgur.com/Go2bZkg.png?1)
-![](http://i.imgur.com/Rl5MZrw.png?1)
+![](http://i.imgur.com/1RvRdNK.png)
+
 
 Important Shortcuts:
 * X/Z - axys constraints
@@ -140,4 +134,3 @@ Important Shortcuts:
 * Delete - delete selected points
 * M - change spread mode of curves
 * Shift+Tab - enable/disable surface snapping
-
