@@ -1,1 +1,1 @@
-Welcome to the mifthtools wiki!
+MiraTools - https://github.com/mifth/mifthtools/wiki/Mira-Tools
