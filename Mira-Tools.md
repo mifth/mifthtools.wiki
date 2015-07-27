@@ -34,6 +34,12 @@ To use it firstly a user should decide will he use either Loop-selection or with
 
 To draw on other surface you need to switch "SurfaceSnapping" checkbox on.
 
+Some examples of usage:
+![](http://i.imgur.com/99unjRR.png)
+![](http://i.imgur.com/vjKXory.png)
+![](http://i.imgur.com/mgNd29F.png)
+![](http://i.imgur.com/JMBQDLy.png)
+
 Important Shortcuts:
 * A - add new loop to a surface
 * Shift+A - add entire new polyloop surface
@@ -41,12 +47,6 @@ Important Shortcuts:
 * C - add new triange for the last vert
 * X - delete previous vert
 * Shift+Tab - switch SurfaceSnapping Mode
-
-Some examples of usage:
-![](http://i.imgur.com/99unjRR.png)
-![](http://i.imgur.com/vjKXory.png)
-![](http://i.imgur.com/mgNd29F.png)
-![](http://i.imgur.com/JMBQDLy.png)
 
 
 # CurveSurfaces Tool
@@ -75,6 +75,7 @@ Important Shortcuts:
 * Ctrl+Click - add a point to a curve
 * L/Shift+L - select all points of the curve.
 * Delete - delete selected points
+
 
 # Noise Tool
 
