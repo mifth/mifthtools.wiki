@@ -2,7 +2,7 @@ Mira Tools are modern modeling and retopology tools.
 This is a set of tools dedicated to my daughter. I love you Mira!
 
 There are 8 Modeling and Retopology Tools which were written during 6 months starting from Mira's born. 
-Some of them were taken from blender like CurveStretch(GStretch) and CurveGuide(BSurfaces). But DrawExtrude, LinearDeformer and CurveGuide tools were taken from Lightwave and Modo as references.
+Some of them were taken from blender like CurveStretch(GStretch) and CurveSurfaces(BSurfaces). But DrawExtrude, LinearDeformer and CurveGuide tools were taken from Lightwave and Modo as references.
 
 # MiraTools Tab
 MiraTools tab is located in T-Panel in Edit Mode only. As these tools are for modeling.
