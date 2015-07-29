@@ -69,7 +69,7 @@ Here is explanation screenshot:
 
 
 There are 2 different modes which can help in some areas - OnCurve Mode and Interpolation Mode.
-Here are some examples of using OnCurve Mode and Interpolation Mode:
+Here are some examples of using OnCurve mode and Interpolation mode:
 ![](http://i.imgur.com/8MD9Fjc.png)
 ![](http://i.imgur.com/ahA5NNO.png)
 
@@ -77,7 +77,7 @@ Important Shortcuts:
 * A - add a new curve to a surface
 * Shift+A - add an entire new surface
 * +/- - add/remove horizontal loops
-* Ctrl++/Ctrl+- - add/remove vertical loops
+* Ctrl++/Ctrl+- - add/remove vertical loops (only for Interpolation mode)
 * Shift+Tab - switch SurfaceSnapping Mode
 * M - change interpolation along the curve
 * Shift+Click - select additive points
