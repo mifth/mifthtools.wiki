@@ -15,6 +15,7 @@ When a user enables the tool - a blue point will appear at the center of selecti
 There are 2 main purposes for the tool:
 - Draw extruded geometry on a surface. To draw on a surface you need to enable "SurfaceSnapping" checkbox at the tools settings.
 - Draw extruded geometry on a screen.
+
 ![](http://i.imgur.com/yUMbVL4.png)
 
 The most important thing in DrawExtrude is first extrude direction. If a user does the first extrude in correct direction then all other extrudes will be correct too. Here is example of first extrudes:
