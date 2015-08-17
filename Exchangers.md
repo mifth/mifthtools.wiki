@@ -12,6 +12,8 @@ Download the zip file: https://github.com/mifth/mifthtools/archive/master.zip
 Usage Example:
 http://www.youtube.com/watch?v=ikfJDB0RC8k
 
+Forum threads:
+http://blenderartists.org/forum/showthread.php?378946-Modo-Blender-Exchanger http://community.thefoundry.co.uk/discussion/topic.aspx?f=119&t=114220
 # Blender
 
 Put the folder https://github.com/mifth/mifthtools/tree/master/other/exchangers/blender into blender addons. Enable the addon and set the path of a folder. The Path should be ABSOLUTE.
