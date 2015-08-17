@@ -1,0 +1,22 @@
+I have made a simple but very useful mesh exchanger for Modo/Blender. It will allow to exchange static models just with one click.
+
+Aim of the Exchanger project - move meshes between apps for modeling/reto/sculpting/uv/painting.
+
+The code is located here:
+https://github.com/mifth/mifthtools/tree/master/other/exchangers
+
+Download the zip file: https://github.com/mifth/mifthtools/archive/master.zip
+
+# Blender
+
+Put the folder https://github.com/mifth/mifthtools/tree/master/other/exchangers/blender into blender addons. Enable the addon and set the path of a folder. The Path should be ABSOLUTE.
+![](http://i.imgur.com/3RlAjBs.png)
+
+The UI will be at Ex tab.
+![](http://i.imgur.com/GZ64tXY.png)
+
+
+# Modo
+
+Copy the CFG file into configs. And the "ex_code" folder into the scripts. Run Modo. The UI will be at the Ex tab.
+![](http://i.imgur.com/t9lWZXk.png)
