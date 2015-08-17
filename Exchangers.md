@@ -23,6 +23,8 @@ The UI will be at Ex tab.
 
 # Modo
 
+## The plugin works for Modo 901 and higher.
+
 Copy the CFG file into configs. And the "ex_code" folder into the scripts. Run Modo. Set the path to the Exchange Folder. The UI will be at the Ex tab.
 
 ![](http://i.imgur.com/t9lWZXk.png)
