@@ -23,6 +23,6 @@ The UI will be at Ex tab.
 
 # Modo
 
-Copy the CFG file into configs. And the "ex_code" folder into the scripts. Run Modo. The UI will be at the Ex tab.
+Copy the CFG file into configs. And the "ex_code" folder into the scripts. Run Modo. Set the path to the Exchange Folder. The UI will be at the Ex tab.
 
 ![](http://i.imgur.com/t9lWZXk.png)
