@@ -7,6 +7,9 @@ https://github.com/mifth/mifthtools/tree/master/other/exchangers
 
 Download the zip file: https://github.com/mifth/mifthtools/archive/master.zip
 
+Usage Example:
+http://www.youtube.com/watch?v=ikfJDB0RC8k
+
 # Blender
 
 Put the folder https://github.com/mifth/mifthtools/tree/master/other/exchangers/blender into blender addons. Enable the addon and set the path of a folder. The Path should be ABSOLUTE.
