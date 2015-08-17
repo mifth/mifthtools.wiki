@@ -1,6 +1,6 @@
 I have made a simple but very useful mesh exchanger for Modo/Blender. It will allow to exchange static models just with one click.
 
-Aim of the Exchanger project - move meshes between apps for modeling/reto/sculpting/uv/painting.
+Aim of the Exchanger project - move meshes between apps for modeling/retopo/sculpting/uv/painting.
 
 All you need is just specify the same exchange folder for apps.
 
