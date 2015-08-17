@@ -2,6 +2,8 @@ I have made a simple but very useful mesh exchanger for Modo/Blender. It will al
 
 Aim of the Exchanger project - move meshes between apps for modeling/reto/sculpting/uv/painting.
 
+All you need is just specify the same exchange folder for apps.
+
 The code is located here:
 https://github.com/mifth/mifthtools/tree/master/other/exchangers
 
