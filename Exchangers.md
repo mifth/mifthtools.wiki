@@ -40,9 +40,9 @@ Installation:
 
 1) According to this [page](http://www.sidefx.com/docs/houdini14.0/hom/independent) copy **exchanger.py** file into your home Houdini folder:
 
-$HOME/houdiniX.Y/python2.7libs/ or $HOME/houdiniX.Y/scripts/python/
+"$HOME/houdiniX.Y/python2.7libs/" or "$HOME/houdiniX.Y/scripts/python/"
 
-2) Copy **exchanger.shelf** into $HOME/houdiniX.Y/toolbar/
+2) Copy **exchanger.shelf** into "$HOME/houdiniX.Y/toolbar/"
 
 3) Run Houdini and add **Ex** toolshelf
 
