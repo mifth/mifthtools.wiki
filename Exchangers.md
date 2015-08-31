@@ -10,7 +10,7 @@ https://github.com/mifth/mifthtools/tree/master/other/exchangers
 Download the zip file: https://github.com/mifth/mifthtools/archive/master.zip
 
 Usage Example:
-http://www.youtube.com/watch?v=ikfJDB0RC8k
+http://www.youtube.com/watch?v=XCtu3fCqeL4
 
 Forum threads:
 http://blenderartists.org/forum/showthread.php?378946-Modo-Blender-Exchanger http://community.thefoundry.co.uk/discussion/topic.aspx?f=119&t=114220
