@@ -34,6 +34,6 @@ Copy the CFG file into configs. And the "ex_code" folder into the scripts. Run M
 
 # Houdini
 
-## The plugin can only import. Exporting is not implemented in Houdini python api.
+## The plugin can only import. Exporting (fbx) is not implemented in Houdini python api.
 
 ![](http://i.imgur.com/4MXUDox.png)
