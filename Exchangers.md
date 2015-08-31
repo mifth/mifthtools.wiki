@@ -36,4 +36,10 @@ Copy the CFG file into configs. And the "ex_code" folder into the scripts. Run M
 
 ## The plugin can only import. Exporting (fbx) is not implemented in Houdini python api.
 
+Installation:
+1) According to this [page](http://www.sidefx.com/docs/houdini14.0/hom/independent) copy exchanger.py file into your home Houdini folder:
+$HOME/houdiniX.Y/python2.7libs/ or $HOME/houdiniX.Y/scripts/python/
+2) Copy exchanger.shelf into $HOME/houdiniX.Y/toolbar/
+3) Run Houdini and add Ex toolshelf
+
 ![](http://i.imgur.com/4MXUDox.png)
