@@ -30,3 +30,10 @@ The UI will be at Ex tab.
 Copy the CFG file into configs. And the "ex_code" folder into the scripts. Run Modo. Set the path to the Exchange Folder. The UI will be at the Ex tab.
 
 ![](http://i.imgur.com/t9lWZXk.png)
+
+
+# Houdini
+
+## The plugin can only import. Exporting is not implemented in Houdini python api.
+
+![](http://i.imgur.com/4MXUDox.png)
