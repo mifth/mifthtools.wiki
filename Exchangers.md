@@ -42,7 +42,6 @@ Installation:
 ![](http://i.imgur.com/rs2eRrr.png)
 
 2) According to this [page](http://www.sidefx.com/docs/houdini14.0/hom/independent) copy **exchanger.py** file into your home Houdini folder:
-
 "$HOME/houdiniX.Y/scripts/python/"
 
 3) Copy **exchanger.shelf** into "$HOME/houdiniX.Y/toolbar/"
