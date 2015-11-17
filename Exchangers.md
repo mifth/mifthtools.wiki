@@ -34,8 +34,6 @@ Copy the CFG file into configs. And the "ex_code" folder into the scripts. Run M
 
 # Houdini
 
-## The plugin can only import. Exporting (fbx) is not implemented in Houdini python api.
-
 Installation:
 
 1) Modify **exchanger.py** file and set your path to a folder like this. 
