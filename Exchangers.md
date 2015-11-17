@@ -46,4 +46,4 @@ Installation:
 
 4) Run Houdini and add **Ex** toolshelf
 
-![](http://i.imgur.com/4MXUDox.png)
+![](http://imgur.com/BFRaA33)
