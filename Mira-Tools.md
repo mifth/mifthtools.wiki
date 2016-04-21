@@ -17,6 +17,10 @@ BlenderArtists Thread: http://blenderartists.org/forum/showthread.php?366107-Mir
 # MiraTools Tab
 MiraTools tab is located in T-Panel in Edit Mode only. As these tools are for modeling.
 
+# MiraTools Inputs
+You can change inputs Blender and Maya.
+![](http://i.imgur.com/UNHyvDS.png)
+
 # DrawExtrude Tool
 This tool allows a user to draw extrudes. Inspiration of this tool was taken from Modo tools.
 
