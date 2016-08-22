@@ -14,6 +14,14 @@ BlenderArtists Thread: http://blenderartists.org/forum/showthread.php?366107-Mir
 - Copy "mira_tools" folder into your addons
 - Enable the addon "MiraTools"
 
+# Some Resources to help to get in
+https://plus.google.com/+MarvinKBreuer/posts/Aoqzu1CgYBq
+https://plus.google.com/+MarvinKBreuer/posts/PQPrBYaRhLt
+https://plus.google.com/+MarvinKBreuer/posts/aWhZhJAMEKj
+https://plus.google.com/+MarvinKBreuer/posts/5Qs4M9Eiaka
+https://plus.google.com/+MarvinKBreuer/posts/P3MK5P4brs7
+https://plus.google.com/+MarvinKBreuer/posts/hrq1xskdq65
+
 # MiraTools Tab
 MiraTools tab is located in T-Panel in Edit Mode only. As these tools are for modeling.
 
