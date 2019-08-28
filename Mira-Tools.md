@@ -15,15 +15,17 @@ BlenderArtists Thread: http://blenderartists.org/forum/showthread.php?366107-Mir
 - Enable the addon "MiraTools"
 
 # Some Resources to help to get in
-https://raw.githubusercontent.com/mkbreuer/TP-Courier/master/Blender%20Addons/MiraTools/miratools_1_draw_extrude.png
-https://raw.githubusercontent.com/mkbreuer/TP-Courier/master/Blender%20Addons/MiraTools/miratools_1_poly_loop.png
-https://raw.githubusercontent.com/mkbreuer/TP-Courier/master/Blender%20Addons/MiraTools/miratools_2_deform.png
-https://raw.githubusercontent.com/mkbreuer/TP-Courier/master/Blender%20Addons/MiraTools/miratools_4_curve_surface.png
-https://raw.githubusercontent.com/mkbreuer/TP-Courier/master/Blender%20Addons/MiraTools/miratools_5_curve_stretch.png
-https://raw.githubusercontent.com/mkbreuer/TP-Courier/master/Blender%20Addons/MiraTools/miratools_6_curve_guide.png
+[![](https://raw.githubusercontent.com/mkbreuer/TP-Courier/master/Blender%20Addons/MiraTools/miratools_1_draw_extrude.png)]
+[![](https://raw.githubusercontent.com/mkbreuer/TP-Courier/master/Blender%20Addons/MiraTools/miratools_1_poly_loop.png)]
+[![](https://raw.githubusercontent.com/mkbreuer/TP-Courier/master/Blender%20Addons/MiraTools/miratools_2_deform.png)]
+[![](https://raw.githubusercontent.com/mkbreuer/TP-Courier/master/Blender%20Addons/MiraTools/miratools_4_curve_surface.png)]
+[![](https://raw.githubusercontent.com/mkbreuer/TP-Courier/master/Blender%20Addons/MiraTools/miratools_5_curve_stretch.png)]
+[![](https://raw.githubusercontent.com/mkbreuer/TP-Courier/master/Blender%20Addons/MiraTools/miratools_6_curve_guide.png)]
 
 # MiraTools Tab
-MiraTools tab is located in T-Panel in Edit Mode only. As these tools are for modeling.
+MiraTools tab is located in T-Panel.
+https://www.youtube.com/watch?v=_toe-7vlxb8
+
 
 # MiraTools Inputs
 You can change inputs Blender and Maya.
