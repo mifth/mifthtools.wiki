@@ -191,3 +191,27 @@ Important Shortcuts:
 * Delete - delete selected points
 * M - change spread mode of curves
 * Shift+Tab - enable/disable surface snapping (For Deform mode only)
+
+
+# Arc Tool
+![](https://i.imgur.com/BDlBrSy.png)
+
+
+# Unbevel Tool
+![](https://i.imgur.com/MtDxHf2.png)
+
+
+# Snap Points Tool
+![](https://i.imgur.com/L4UttZK.png)
+
+
+# Retopo Loops Tool
+In Object Mode.
+![](https://i.imgur.com/Yq0yFA4.png)
+
+
+
+# UV Wrap Tool
+In Object Mode.
+![](https://i.imgur.com/XBlYVSB.png)
+![](https://i.imgur.com/Mup25si.png)
